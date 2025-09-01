@@ -1,0 +1,12 @@
+[
+  {
+    "internalName": "tts-custom",
+    "displayName": "TTS Plugin - custom",
+    "author": "suddenbreakfast",
+    "support": "https://github.com/suddenbreakfast/tts-plugin-custom",
+    "description": "Adds text-to-speech features. and GIM chat!",
+    "version": "1.0",
+    "sha512sum": "8218b958fb2b14fb504e787c77621941d20fba612d7e52a1b01bf03aeb2ea4bcd1c3200e3f29c30a265200dc79b4676fca98e5290643c9064f360f89d8638eff",
+    "url": "https://raw.githubusercontent.com/suddenbreakfast/my-runelite-plugins/main/plugins/tts-custom/tts-1.08.jar"
+  }
+]
